@@ -473,12 +473,12 @@ const QUESTIONS=[
 ];
 const CHAPTERS={6:'악성 코드',7:'암호의 이해',9:'보안 시스템',13:'보안 관리'};
 const KEY='security_final_progress_v1';
-const PREF_KEY='security_final_settings_v1';
+const PREF_KEY='security_final_settings_v2';
 const MOCK_SIZES=[10,20,30];
 const byId=Object.fromEntries(QUESTIONS.map(q=>[q.id,q]));
 const TOTAL=QUESTIONS.length;
 const DEFAULT_STATS=()=>({attempts:0,correct:0,seen:{},mastery:{},wrongCounts:{},bookmarks:[],overrides:{}});
-const settings={scope:'all',kind:'all',mode:'normal',shuffle:true,shuffleChoices:true,mockSize:20};
+const settings={scope:'all',kind:'book',mode:'normal',shuffle:true,shuffleChoices:false,mockSize:20};
 loadPrefs();
 let stats=loadStats();
 let session=null;
